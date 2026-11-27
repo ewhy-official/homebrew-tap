@@ -25,9 +25,9 @@
 cask "claudine" do
   arch arm: "arm64", intel: "x64"
 
-  version "1.0.0,bc9afaaa1fe3"
-  sha256 arm:   "140d2def81c40e5ea2569a236245c2a6d3992a10ac45cc2ee36c21b53713a494",
-         intel: "66e481a5f7ff1ae1e4775f2d5a4394e7379438fb3250d4858846a97c7ded9447"
+  version "1.0.0,62843dcfd0dd"
+  sha256 arm:   "a00fe3ffaf895be3923c954f1cb28c89384224dbf14b21a5fde69245003b659c",
+         intel: "8d25eb4a818ffb1c43c4794d11d9eeef12140ba8c3e1effa3aa4b7c1284e373b"
 
   url "https://cld.ewhy.eu/mac/Claudine-#{arch}-#{version.csv.second}.tar.gz"
   name "Claudine"
