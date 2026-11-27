@@ -25,11 +25,11 @@
 cask "claudine" do
   arch arm: "arm64", intel: "x64"
 
-  version "1.0.0,7b8365a3b3cb"
-  sha256 arm:   "5df8f115b280e9a9221385d02a25e12209538a4836d3fe18f53a8791ea728e29",
-         intel: "e7d3560bf69480f956ca843ba7a99b69a15fd4ba3d050b605bcbcca8213ee4fa"
+  version "1.0.0,bc9afaaa1fe3"
+  sha256 arm:   "140d2def81c40e5ea2569a236245c2a6d3992a10ac45cc2ee36c21b53713a494",
+         intel: "66e481a5f7ff1ae1e4775f2d5a4394e7379438fb3250d4858846a97c7ded9447"
 
-  url "https://claudine.ewhy.eu/mac/Claudine-#{arch}-#{version.csv.second}.tar.gz"
+  url "https://cld.ewhy.eu/mac/Claudine-#{arch}-#{version.csv.second}.tar.gz"
   name "Claudine"
   desc "Usage and limits of Claude Code, ChatGPT/Codex and Featherless in the menu bar"
   homepage "https://claudine.ewhy.eu/"
